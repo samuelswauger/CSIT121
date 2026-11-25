@@ -1,0 +1,32 @@
+body {
+    background-color: lightgreen;
+    font-size: 16px;
+}
+p {
+    font-family: Times, serif;
+    color: red;
+}
+li {
+    font-family: Impact, serif;
+    color: coral;
+}
+#heading {
+    color: darkred;
+    text-align: center;
+}
+.highlight {
+    background-color: yellow;
+    font-weight: bold;
+}
+main {
+    display: grid;
+    grid-template-columns: 1fr;
+}
+@media (min-width: 800px) {
+    body {
+        font-size: 18px;
+    }
+    main {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+}
