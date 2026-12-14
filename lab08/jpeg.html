@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 08: Image File Formats - The JPEG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topnav" id="myTopnav">
+        <a href="index.html">Home</a>
+        <a href="png.html">The PNG</a>
+        <a href="jpeg.html" class="active">The JPEG</a>
+        <button class="icon" onclick="myFunction()" aria-label="Menu">&#9776;</button>
+    </nav>
+
+    <main>
+        <h1>JPEG Time</h1>
+        <p>Here is a picture of my fiancée and me in St. Petersburg, Russia, several years ago. We were eating some very delicious donuts, and we both agree those were the best donuts we've ever had!</p>
+        <img src="images/russian-donuts.JPEG" alt="Pishki in St. Petersburg, Russia">
+    </main>
+
+    <script>
+        // From W3Schools Responsive Top Navigation
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+</body>
+</html>

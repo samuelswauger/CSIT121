@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Lab 08: Image File Formats - The PNG</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="topnav" id="myTopnav">
+        <a href="index.html">Home</a>
+        <a href="png.html" class="active">The PNG</a>
+        <a href="jpeg.html">The JPEG</a>
+        <button class="icon" onclick="myFunction()" aria-label="Menu">&#9776;</button>
+    </nav>
+
+    <main>
+        <h1>PNG Time</h1>
+        <p>This was also something I tried using for my Minecraft server's website. It's a Minecraft villager who looks like a DJ. It comes from the <a href="https://www.curseforge.com/minecraft/mc-mods/dj-villager">DJ Villager Minecraft Mod</a>. I've never played with it before!</p>
+        <img src="images/dj-villager.png" alt="The DJ Villager">
+    </main>
+
+    <script>
+        // From W3Schools Responsive Top Navigation
+        function myFunction() {
+            var x = document.getElementById("myTopnav");
+            if (x.className === "topnav") {
+                x.className += " responsive";
+            } else {
+                x.className = "topnav";
+            }
+        }
+    </script>
+</body>
+</html>
